@@ -2,9 +2,24 @@
     <section class="hero">
         <h1>Volumetric Analysis</h1>
         <p>Form Three -Chemistry</p>
-        <button>Start Course</button>
+        <button @click="scrollToVideo">Start Course</button>
     </section>
     </template>
+    <script setup>
+const scrollToVideo = () => {
+    // We target the iframe that has the ID "fyorIthEisA?si=p7t_giXc-l-h9Sq4" (from CourseLayout.vue)
+    const videoElement = document.getElementById('fyorIthEisA?si=p7t_giXc-l-h9Sq4');
+    
+    if (videoElement) {
+        // Scroll smoothly to the position of the video element
+        videoElement.scrollIntoView({
+            behavior: 'smooth',
+            // 'start' aligns the top edge of the element with the top of the viewport
+            block: 'start'
+        });
+    }
+};
+</script>
 
     <style scoped>
 .hero{

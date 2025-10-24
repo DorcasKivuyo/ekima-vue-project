@@ -9,7 +9,15 @@
         </div>
 
         <div class="video-player">
-            <p>Video Placeholder</p>
+            <iframe width="560" height="315"
+            id="fyorIthEisA?si=p7t_giXc-l-h9Sq4"
+            src="https://www.youtube.com/embed/fyorIthEisA?si=p7t_giXc-l-h9Sq4"
+            title="YouTube video player"
+            frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+            ></iframe>
+
         </div>
 
         <div class="topic-info">
@@ -235,9 +243,11 @@ import TheNoteAccordion from './TheNoteAccordion.vue';
     cursor: pointer;
 }
 .topic-icon{
-    width: 40px;
-    height: 40px;
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
     flex-shrink: 0;
+    transition: transform 0.3s ease;
 }
 .topic-text-content{
     flex-grow: 1;
@@ -259,6 +269,9 @@ import TheNoteAccordion from './TheNoteAccordion.vue';
     font-size: 0.8rem;
     color: #999;
     margin: 0;
+}
+.topic-item:hover .topic-icon {
+    transform: scale(1.2); 
 }
 
 </style>
